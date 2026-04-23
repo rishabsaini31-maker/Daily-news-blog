@@ -1,0 +1,11 @@
+{
+  "name": "khushi-assignment",
+  "version": "1.0.0",
+  "description": "Static HTML/CSS/JS Assignment",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 3001"
+  },
+  "author": "",
+  "license": "ISC"
+}
